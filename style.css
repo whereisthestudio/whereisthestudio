@@ -1,0 +1,89 @@
+/* 1. Initialization */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600;800& display=swap');
+
+/* 2. Base */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+/* 3. Header */
+/* Menu Button */
+#menu-btn {
+  width: 35px; height: 35px;
+  background: transparent;
+  border: 1px solid white; border-radius: 5px;
+  padding: 6.25px;
+  display: flex; flex-direction: column; justify-content: space-between; align-items: stretch;
+}
+
+.bar {
+  width: 100%; height: 1.5px;
+  background: white;
+  border: 1.5px solid white; border-radius: 10px;
+  transition: 0.3s ease-in-out;
+}
+
+#menu-btn.active .bar:nth-of-type(1) { transform: translate(0, 9.5px) rotate(45deg); }
+#menu-btn.active .bar:nth-of-type(2) { opacity: 0; }
+#menu-btn.active .bar:nth-of-type(3) { transform: translate(0, -9.5px) rotate(-45deg); }
+
+/* Navigation Button & Container */
+.nav-btn-container {
+  width: 100%; max-height: 0;
+  background: white;
+  display: flex; flex-direction: column;
+  overflow: hidden;
+  transition: max-height 1s ease-in-out;
+}
+
+.nav-btn {
+  font-size: 1.05rem; font-weight: 500;
+  color: gray;
+  padding: 7.5px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.nav-btn.active { color: black; }
+
+/* 5. Content Container */
+/* Base */
+.content-container {
+  background: white;
+  border-width: 1px 0 1px 0; border-style: solid; border-color: lightgray;
+  padding: 5px;
+  display: none; flex-direction: column; justify-content: center; align-items: center;
+  gap: 5px;
+}
+
+.content-container.show { display: flex; }
+
+/* Contents (About) */
+.skeleton-effect {
+  width: 100%; height: 100px;
+  position: relative;
+  background: linear-gradient(90deg, black, white, black); background-size: 200% 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px 1px black;
+  animation: shimmer 10s linear infinite;
+}
+
+.skeleton-effect span {
+  font-size: 1.1rem; font-weight: 500;
+  color: #eee;
+  position: absolute;
+  text-shadow: 0 0 10px black;
+  bottom: 5px; left: 5px;
+}
+
+/* Contents (Credit) */
+.link-site { font-size: 1.35rem; color: gray; transition: 0.3s ease; }
+
+.link-site:nth-of-type(1):hover { color: #ff0033; }
+.link-site:nth-of-type(2):hover { color: cyan; }
+.link-site:nth-of-type(3):hover { color: #dd2a7b; }
+.link-site:nth-of-type(4):hover { color: #1877f2; }
+.link-site:nth-of-type(5):hover, .link-site:nth-of-type(6):hover, .link-site:nth-of-type(7):hover { color: black; }
+
+/* 6. Animation */
+@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+@keyframes showHeader { from { opacity: 0; transform: translate(0, -50px); } to { opacity: 1; transform: translate(0, 0); } }
+@keyframes showContainerItem { from { opacity: 0; transform: translate(0, 50px); } to { opacity: 1; transform: translate(0, 0); } }

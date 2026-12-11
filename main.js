@@ -10,9 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   
   // 2. Navigation Button (Header)
-  if (document.querySelector('.studio-icon')) document.querySelector('.studio-icon').onclick = (e) => {
-    e.preventDefault();
-    
+  if (document.querySelector('.studio-icon')) document.querySelector('.studio-icon').onclick = () => {
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
     document.querySelectorAll('.content-container').forEach(c => c.classList.remove('show'));
     
@@ -22,9 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   
   document.querySelectorAll('.nav-btn').forEach((item, index) => {
-    item.onclick = (e) => {
-      e.preventDefault();
-      
+    item.onclick = () => {
       document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
       document.querySelectorAll('.content-container').forEach(c => c.classList.remove('show'));
       item.classList.add('active');

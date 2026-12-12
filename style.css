@@ -1,10 +1,7 @@
-/* 1. Initialization */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600;800& display=swap');
+/* 1. Base */
+*, *::before, *::after { box-sizing: border-box; }
 
-/* 2. Base */
-* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
-
-/* 3. Header */
+/* 2. Header */
 /* Menu Button */
 #menu-btn {
   width: 35px; height: 35px;
@@ -44,7 +41,7 @@
 
 .nav-btn.active { color: black; }
 
-/* 5. Content Container */
+/* 3. Content Container */
 /* Base */
 .content-container {
   background: white;
@@ -66,14 +63,6 @@
   animation: shimmer 10s linear infinite;
 }
 
-.skeleton-effect span {
-  font-size: 1.1rem; font-weight: 500;
-  color: #eee;
-  position: absolute;
-  text-shadow: 0 0 10px black;
-  bottom: 5px; left: 5px;
-}
-
 /* Contents (Credit) */
 .link-site { font-size: 1.35rem; color: gray; transition: 0.3s ease; }
 
@@ -83,7 +72,7 @@
 .link-site:nth-of-type(4):hover { color: #1877f2; }
 .link-site:nth-of-type(5):hover, .link-site:nth-of-type(6):hover, .link-site:nth-of-type(7):hover { color: black; }
 
-/* 6. Animation */
+/* 4. Animation */
 @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 @keyframes showHeader { from { opacity: 0; transform: translate(0, -50px); } to { opacity: 1; transform: translate(0, 0); } }
 @keyframes showContainerItem { from { opacity: 0; transform: translate(0, 50px); } to { opacity: 1; transform: translate(0, 0); } }

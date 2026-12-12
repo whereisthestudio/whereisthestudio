@@ -23,10 +23,16 @@
   <meta name="twitter:url" content="https://whereisthestudio.vercel.app" />
   
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600;800& display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 </head>
 
-<body style="width: 100%; height: 100%; background: #212121; overflow: hidden;">
+<body style="
+  width: 100%; height: 100%;
+  margin: 0; padding: 0;
+  background: #212121;
+  font-family: 'Inter', sans-serif;
+">
   <!-- Header -->
   <header style="
     position: sticky;
@@ -57,7 +63,13 @@
     <!-- About -->
     <section class="content-container show" id="about">
       <div class="skeleton-effect">
-        <span>We made an cool stuff.</span>
+        <span style="
+          font-size: 1.1rem; font-weight: 500;
+          color: #eee;
+          position: absolute;
+          text-shadow: 0 0 15px black;
+          bottom: 5px; left: 5px;
+        ">We made an cool stuff.</span>
       </div>
       
       <h3 style="

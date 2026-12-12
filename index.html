@@ -62,7 +62,14 @@
   <main style="display: flex; flex-direction: column; animation: showContainerItem 0.5s ease;" id="home">
     <!-- About -->
     <section class="content-container show" id="about">
-      <div class="skeleton-effect">
+      <div style="
+        width: 100%; height: 100px;
+        position: relative;
+        background: linear-gradient(90deg, black, white, black); background-size: 200% 100%;
+        border-radius: 10px;
+        box-shadow: 0 0 10px 1px black;
+        animation: shimmer 10s linear infinite;
+      ">
         <span style="
           font-size: 1.1rem; font-weight: 500;
           color: #eee;

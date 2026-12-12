@@ -53,16 +53,6 @@
 
 .content-container.show { display: flex; }
 
-/* Contents (About) */
-.skeleton-effect {
-  width: 100%; height: 100px;
-  position: relative;
-  background: linear-gradient(90deg, black, white, black); background-size: 200% 100%;
-  border-radius: 10px;
-  box-shadow: 0 0 10px 1px black;
-  animation: shimmer 10s linear infinite;
-}
-
 /* Contents (Credit) */
 .link-site { font-size: 1.35rem; color: gray; transition: 0.3s ease; }
 

@@ -45,7 +45,7 @@
   ">
     <!-- Content Wrapper -->
     <div style="padding: 2px 5px; display: flex; justify-content: space-between; align-items: center;">
-      <a class="studio-icon" style="width: 40px; height: 40px; overflow: hidden;" href="#about"><img src="img/studioicon.png" alt="Where Is The Studio Picture" style="width: 100%; height: 100%; object-fit: cover;"></a>
+      <a class="studio-icon" style="width: 40px; height: 40px; overflow: hidden;" href="#home"><img src="img/studioicon.png" alt="Where Is The Studio Picture" style="width: 100%; height: 100%; object-fit: cover;"></a>
       
       <button id="menu-btn" aria-label="Menu Button">
         <span class="bar"></span> <span class="bar"></span> <span class="bar"></span>
@@ -54,80 +54,16 @@
     
     <!-- Navigation Button -->
     <nav class="nav-btn-container">
-      <span class="nav-btn active">Home</span>
-      <span class="nav-btn">Product</span>
+      <a class="nav-btn active" href="#/home">Home</a>
+      <a class="nav-btn" href="#/about">About</a>
+      <a class="nav-btn" href="#/project">Project</a>
+      <a class="nav-btn" href="#/blog">Blog</a>
+      <a class="nav-btn" href="#/contact">Contact</a>
     </nav>
   </header>
   
   <!-- Content Container -->
-  <main style="display: flex; flex-direction: column; animation: showContainerItem 0.5s ease;" id="home">
-    <!-- About -->
-    <section class="content-container show" id="about">
-      <div style="
-        width: 100%; height: 100px;
-        position: relative;
-        background: linear-gradient(90deg, black, white, black); background-size: 200% 100%;
-        border-radius: 10px;
-        box-shadow: 0 0 10px 1px black;
-        animation: shimmer 10s linear infinite;
-      ">
-        <span style="
-          font-size: 1.1rem; font-weight: 500;
-          color: #eee;
-          position: absolute;
-          text-shadow: 0 0 15px black;
-          bottom: 5px; left: 5px;
-        ">We made an cool stuff.</span>
-      </div>
-      
-      <h3 style="
-        font-size: 1.4rem; font-weight: 500;
-        color: black;
-        border-bottom: 1px solid gray;
-      ">About</h3>
-      
-      <p style="font-size: 1.1rem; font-weight: 500; text-align: center;"><span style="font-weight: 600;">Where Is The Studio</span> is a small independent studio based in Lampung, Indonesia. Founded since November 2026 by <span style="font-weight: 600;">Fahreza Yurian Rastafara</span>.</p>
-    </section>
-    
-    <!-- Product -->
-    <section class="content-container" id="product">
-      <h3 style="
-        font-size: 1.4rem; font-weight: 500;
-        color: black;
-        border-bottom: 1px solid gray;
-      ">Product</h3>
-      
-      <span style="font-size: 1.1rem; font-weight: 500;">There isn't any yet.</span>
-    </section>
-    
-    <!-- Credit -->
-    <section>
-      <footer style="
-        background: #eee;
-        padding: 5px;
-        display: flex; flex-direction: column; justify-content: center; align-items: center;
-        gap: 5px;
-      ">
-        <p style="font-size: 1.05rem; font-weight: 500;">© <span id="year"></span> Where Is The Studio</p>
-        
-        <div style="display: flex; gap: 2.5px;">
-          <a class="link-site" href="https://www.youtube.com/@WhereIsTheStudios" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-          
-          <a class="link-site" href="https://www.tiktok.com/@where.is.the.stud" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-          
-          <a class="link-site" href="https://www.instagram.com/whereisthestudios" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          
-          <a class="link-site" href="https://www.facebook.com/whereisthestudio" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-          
-          <a class="link-site" href="https://x.com/whereisthestud" target="_blank" rel="noopener noreferrer" aria-label="X/Twitter"><i class="fab fa-x-twitter"></i></a>
-          
-          <a class="link-site" href="https://www.threads.net/@whereisthestudios" target="_blank" rel="noopener noreferrer" aria-label="Threads"><i class="fab fa-square-threads"></i></a>
-          
-          <a class="link-site" href="https://github.com/whereisthestudio" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        </div>
-      </footer>
-    </section>
-  </main>
+  <main class="content-card-wrapper" style="display: flex; flex-direction: column; animation: showContainerItem 0.5s ease;"></main>
   
   <script src="main.js"></script>
 </body>

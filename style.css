@@ -28,8 +28,10 @@
   background: white;
   display: flex; flex-direction: column;
   overflow: hidden;
-  transition: max-height 1s ease-in-out;
+  transition: 0.5s ease;
 }
+
+.nav-btn-container.show { max-height: 100000px; }
 
 .nav-btn {
   font-size: 1.05rem; font-weight: 500;
@@ -41,17 +43,15 @@
 
 .nav-btn.active { color: black; }
 
-/* 3. Content Container */
+/* 3. Content Card */
 /* Base */
-.content-container {
+.content-card {
   background: white;
   border-width: 1px 0 1px 0; border-style: solid; border-color: lightgray;
   padding: 5px;
-  display: none; flex-direction: column; justify-content: center; align-items: center;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
   gap: 5px;
 }
-
-.content-container.show { display: flex; }
 
 /* Contents (Credit) */
 .link-site { font-size: 1.35rem; color: gray; transition: 0.3s ease; }

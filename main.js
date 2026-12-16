@@ -1,38 +1,54 @@
-// Run All
-"use strict";
-document.addEventListener('DOMContentLoaded', () => {
-  // 1. Menu Button
-  if (document.getElementById('menu-btn')) {
-    document.getElementById('menu-btn').onclick = () => {
-      document.getElementById('menu-btn').classList.toggle('active');
-      document.querySelector('.nav-btn-container').style = document.getElementById('menu-btn').classList.contains('active') ? "max-height: 10000px;" : "max-height: 0;";
-    };
-  }
-  
-  // 2. Navigation Button (Header)
-  if (document.querySelector('.studio-icon')) document.querySelector('.studio-icon').onclick = () => {
-    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
-    document.querySelectorAll('.content-container').forEach(c => c.classList.remove('show'));
-    
-    document.querySelectorAll('.nav-btn')[0].classList.add('active');
-    document.querySelectorAll('.content-container')[0].classList.add('show');
-    
-  };
-  
-  document.querySelectorAll('.nav-btn').forEach((item, index) => {
-    item.onclick = () => {
-      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
-      document.querySelectorAll('.content-container').forEach(c => c.classList.remove('show'));
-      item.classList.add('active');
-      
-      if (index === 0) {
-        document.querySelectorAll('.content-container')[0].classList.add('show');
-      } else if (index === 1) {
-        document.querySelectorAll('.content-container')[1].classList.add('show');
-      }
-    };
-  });
-  
-  // 3. Copyright Sign
-  if (document.getElementById('year')) document.getElementById('year').textContent = new Date().getFullYear();
+const menuBtn = document.getElementById('menu-btn');
+const navContainer = document.querySelector('.nav-btn-container');
+const navLinks = document.querySelectorAll('.nav-btn');
+const wrapper = document.querySelector('.content-card-wrapper');
+
+function closeMenu() {
+  menuBtn?.classList.remove('active');
+  navContainer?.classList.remove('show');
+}
+
+menuBtn?.addEventListener('click', () => {
+  menuBtn.classList.toggle('active');
+  navContainer?.classList.toggle('show');
 });
+
+const pages = {
+  "/home": `
+    <section class="content-card" id="home">
+      <div style="
+        width: 100%; height: 100px;
+        background: linear-gradient(90deg, #333, #777, #333);
+        background-size: 200% 100%;
+        animation: shimmer 1s linear infinite;
+        border-radius: 8px;
+      "></div>
+    </section>
+  `,
+  "/about": `<section class="content-card"><h2>About</h2></section>`,
+  "/project": `<section class="content-card"><h2>Project</h2></section>`,
+  "/blog": `<section class="content-card"><h2>Blog</h2></section>`,
+  "/contact": `<section class="content-card"><h2>Contact</h2></section>`,
+};
+
+function renderRoute() {
+  const currentRoute = window.location.hash.slice(1) || '/home';
+  if (!wrapper) return;
+
+  wrapper.innerHTML = pages[currentRoute] || `
+    <section class="content-card">
+      <h1>404</h1>
+      <p>Page not found.</p>
+    </section>
+  `;
+
+  navLinks.forEach((link) => {
+    const isMatch = link.getAttribute('href') === `#${currentRoute}`;
+    link.classList.toggle('active', isMatch);
+  });
+
+  closeMenu();
+}
+
+window.addEventListener('hashchange', renderRoute);
+window.addEventListener('DOMContentLoaded', renderRoute);

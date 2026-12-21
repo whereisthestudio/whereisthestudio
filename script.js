@@ -66,7 +66,18 @@ const pages = {
         border-bottom: 1px solid #444;
         padding: 0 0 1px 0;
       ">Blog</h2>
-      <p style="font-size: 1.1rem; font-weight: 500; color: black;">There isn't any yet.</p>
+
+      <div style="
+        width: 100%;
+        border: 1px solid #444; border-radius: 5px;
+        padding: 5px;
+        display: flex; flex-direction: column;
+        gap: 5px;
+      ">
+        <h4 style="font-size: 1.2rem; font-weight: 600; color: #242424; text-align: center;">Branch</h4>
+
+        
+      </div>
     </section>
   `,
   "/contact": `

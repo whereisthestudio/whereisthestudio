@@ -33,7 +33,7 @@ const pages = {
           color: white;
           text-shadow: 0 0 2.5px black;
           bottom: 10px; left: 10px;
-        ">We made an cool stuff</span>
+        ">We made cool stuff</span>
       </div>
     </section>
   `,
@@ -68,7 +68,7 @@ const pages = {
       ">Blog</h2>
 
       <div style="
-        width: 100%;
+        width: 100%; height: 100%;
         border: 1px solid #444; border-radius: 5px;
         padding: 5px;
         display: flex; flex-direction: column;
@@ -76,7 +76,7 @@ const pages = {
       ">
         <h4 style="font-size: 1.2rem; font-weight: 600; color: #242424; text-align: center;">Branch</h4>
 
-        
+        <p style="color: #222; text-align: center;">We create a new branch to build the project using a mobile phone. The name is <a style="font-weight: 600; color: black;" href="https://tothelabs.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="To The Labs Site">To The Labs</a>.</p>
       </div>
     </section>
   `,

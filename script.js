@@ -76,7 +76,7 @@ const pages = {
       ">
         <h4 style="font-size: 1.2rem; font-weight: 600; color: #242424; text-align: center;">Branch</h4>
 
-        <p style="color: #222; text-align: center;">We create a new branch to build the project using a mobile phone. The name is <a style="font-weight: 600; color: black;" href="https://github.com/tothelabs" target="_blank" rel="noopener noreferrer" aria-label="To The Labs Site">To The Labs</a>.</p>
+        <p style="color: #222; text-align: center;">We create a new branch to build the project using a mobile phone. The name is <a style="font-weight: 600; color: black;" href="https://tothelabs.github.io/tothelabs" target="_blank" rel="noopener noreferrer" aria-label="To The Labs Site">To The Labs</a>.</p>
       </div>
     </section>
   `,
